@@ -1,1 +1,3 @@
-Welcome to the Psych-Engine-Deluxe wiki!
+## FAQ
+
+Nothing yet
